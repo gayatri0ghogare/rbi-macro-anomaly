@@ -35,3 +35,6 @@ Thumbs.db
 
 # Docker volumes
 postgres_data/
+
+ingestion/data/*.xlsx
+ingestion/data/*.csv
