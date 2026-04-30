@@ -1,0 +1,37 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets — NEVER commit these
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# dbt
+dbt_models/target/
+dbt_models/dbt_packages/
+dbt_models/logs/
+dbt_models/.user.yml
+
+# Logs & data
+logs/
+*.log
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+postgres_data/
