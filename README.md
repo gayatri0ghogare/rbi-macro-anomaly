@@ -33,6 +33,7 @@ and the rupee exchange rate simultaneously.
 ---
 
 ## Architecture
+```
 RBI DBIE (Excel)          FRED API
 CPI, Forex, Repo          USD/INR
 │                      │
@@ -67,6 +68,7 @@ Anomaly Detection
 │
 ▼
 matplotlib visualizations saved to anomaly/plots/
+```
 ---
 
 ## Dataset
