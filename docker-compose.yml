@@ -1,5 +1,8 @@
 ﻿version: "3.9"
 
+# Docker Compose for production/cloud deployment of PostgreSQL only.
+# For local development, PostgreSQL is run natively.
+
 services:
   postgres:
     image: postgres:15-alpine
@@ -20,23 +23,5 @@ services:
       timeout: 5s
       retries: 5
 
-  grafana:
-    image: grafana/grafana:10.2.3
-    container_name: rbi_grafana
-    restart: unless-stopped
-    ports:
-      - "3000:3000"
-    environment:
-      GF_SECURITY_ADMIN_USER: admin
-      GF_SECURITY_ADMIN_PASSWORD: admin
-      GF_AUTH_ANONYMOUS_ENABLED: "true"
-    volumes:
-      - grafana_data:/var/lib/grafana
-      - ./dashboard/grafana_provisioning:/etc/grafana/provisioning
-    depends_on:
-      postgres:
-        condition: service_healthy
-
 volumes:
   postgres_data:
-  grafana_data:

@@ -83,7 +83,7 @@ def detect_zscore(df: pd.DataFrame, indicator_code: str,
             "data_date":      row["data_date"].date(),
             "method":         "ZSCORE",
             "anomaly_type":   "outlier",
-            "anomaly_score":  round(float(row["zscore"]), 4),
+            "anomaly_score":  round(abs(float(row["zscore"])), 4),
             "threshold_used": threshold,
             "notes":          f"Rolling {window}-period Z-score",
         })

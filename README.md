@@ -10,6 +10,8 @@ data warehousing, time-series modelling, and indicator surveillance.
 ---
 
 ## Results Summary
+> Anomaly scores represent magnitude of deviation (absolute value).
+> Direction is preserved in the raw `value` column of `fact_macro_series`.
 
 | Indicator | Method | Anomalies Found | Key Events Confirmed |
 |---|---|---|---|
@@ -21,6 +23,7 @@ data warehousing, time-series modelling, and indicator surveillance.
 | USD/INR | Chow Test | 4 structural breaks | Currency regime shifts at each macro event |
 | USD/INR | PELT | 7 breakpoints | Most breakpoints — daily series captures more transitions |
 | USD/INR | Z-score | 4 outliers | Extreme depreciation/appreciation days |
+
 
 **All Chow tests returned p≈0.000**, confirming that demonetization (Nov 2016),
 COVID (Mar 2020), the 2022 inflation surge, and the 2023 RBI rate pause each
@@ -61,6 +64,9 @@ Anomaly Detection
 │  PELT (ruptures, RBF)  │
 │  Chow test (known dates)│
 └─────────────────────────┘
+│
+▼
+matplotlib visualizations saved to anomaly/plots/
 ---
 
 ## Dataset
