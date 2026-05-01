@@ -121,6 +121,8 @@ as RBI prioritised growth over inflation targeting.
 ---
 
 ## Repository Structure
+
+```
 rbi-macro-anomaly/
 ├── ingestion/
 │   ├── db.py                  # SQLAlchemy engine, dim_time upsert
@@ -139,10 +141,16 @@ rbi-macro-anomaly/
 │   ├── detect.py              # Z-score, PELT, Chow test
 │   ├── visualize.py           # Matplotlib plots
 │   └── plots/                 # Output PNGs (embedded below)
-├── docker-compose.yml         # Postgres + Grafana (production deploy)
+├── tests/
+│   ├── conftest.py
+│   ├── test_ingestion.py
+│   └── test_anomaly.py
+├── dashboard/
+│   └── README.md              # Visualisation notes
+├── docker-compose.yml         # Postgres only (production deploy)
 ├── requirements.txt
 └── README.md
----
+```
 
 ## Visualizations
 
